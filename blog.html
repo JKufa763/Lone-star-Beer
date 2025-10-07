@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width", initial-scale="1.0">
+  <title>Our Blog</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+  <nav style="color:maroon ;" class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="lone-star-beer-logo.png" alt="Company-Logo" height="40px" width="90px">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ourbeers.html">Our Beers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <div class="hamburger">
+    <i class="fas fa-bars"></i>
+  </div>
+  <div class="cookie-banner">
+    <p>This website uses cookies to improve your experience.</p>
+    <button>Accept</button>
+    <button>Decline</button>
+  </div>
+  </div>
+  <main>
+    <h2>Welcome to Our Beer Blog!</h2>
+    <p>Explore our articles on brewing tips, beer styles, and more.</p>
+
+    <!-- Introduction Section -->
+    <section class="introduction">
+        <h3>Introduction</h3>
+        <p>Welcome to the Beer Company Blog! Here, we share our passion for brewing and everything related to beer. Whether you're a seasoned brewer or just starting your journey, our blog offers a wealth of information, tips, and insights into the world of beer. From brewing techniques to the latest trends in craft beer, we aim to inspire and educate our readers. Join us as we explore the rich history and diverse flavors of beer, and discover new recipes and brewing methods that you can try at home!</p>
+       
+        <img src="lone2.jpg" alt="Beer" class="centered-image"> <!-- Centered Image -->
+
+        <aside class="sidebar">
+            <section class="newsletter">
+                <h3>Newsletter Subscription</h3>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+
+            <section class="recent-posts">
+                <h3>Recent Posts</h3>
+                <ul>
+                    <li><a href="#">Post Title 1</a></li>
+                    <li><a href="#">Post Title 2</a></li>
+                    <li><a href="#">Post Title 3</a></li>
+                </ul>
+            </section>
+
+            <section class="popular-posts">
+                <h3>Popular Posts</h3>
+                <ul>
+                    <li><a href="#">Popular Post 1</a></li>
+                    <li><a href="#">Popular Post 2</a></li>
+                    <li><a href="#">Popular Post 3</a></li>
+                </ul>
+            </section>
+
+            <section class="categories">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Brewing Tips</a></li>
+                    <li><a href="#">Beer Styles</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </section>
+
+            <section class="social-media">
+                <h3>Follow Us</h3>
+                <a href="https://twitter.com/yourprofile" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://facebook.com/yourprofile" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://instagram.com/yourprofile" target="_blank"><i class="fab fa-instagram"></i></a>
+            </section>
+        </aside>
+    </div>
+    
+            
+    <section class="featured-posts" id="blog-posts">
+        <h2>Featured Posts</h2>
+        <article class="post">
+            <h3>Understanding Beer Styles</h3>
+            <p><strong>Author:</strong> Gordon Strong | <strong>Date:</strong> October 31, 2011</p>
+            <img src="beer styles.PNG" alt="Different Beer Styles" class="centered-image">
+            <p>Explore the different styles of beer and what makes each unique. In this book, Strong explains how to envision the essence of a beer style, and what makes it distinct from other styles</p>
+            <p><strong>Tags:</strong> #Beer #Styles</p>
+            <div class="social-share">
+                <a href="#" class="share-facebook">Share on Facebook
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="share-twitter">Share on Twitter</a>
+            </div>
+            <div class="comment-section">
+                <h4>Comments</h4>
+                <div id="comment-list-1"></div>
+                <form class="comment-form" onsubmit="addComment(event, 1)">
+                    <input type="text" placeholder="Your Name" required>
+                    <textarea placeholder="Your Comment" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </article>
+
+        <article class="post">
+            <h3>Brewing Tips for Beginners</h3>
+            <p><strong>Author:</strong> John Krochune and Mike Warren | <strong>Date:</strong> October 2019 </p>
+            <img src="brewing tips.PNG" alt="Brewing Tips">
+            <p>Learn the basics of brewing your own beer at home.You love craft beer—now imagine brewing it in your own home. With complete, step-by-step instructions, Beer Brewing 101 makes it easy to begin crafting fresh, homemade beer. Jump right in by using a beer kit to brew up your first delicious batch—everything you need to know is here.</p>
+            <p><strong>Tags:</strong> #Brewing #Tips</p>
+            <div class="social-share">
+                <a href="#" class="share-facebook">Share on Facebook
+                    <i class="fab fa-facebook"></i> 
+                </a>
+                <a href="#" class="share-twitter">Share on Twitter</a>
+            </div>
+            <div class="comment-section">
+                <h4>Comments</h4>
+                <div id="comment-list-2"></div>
+                <form class="comment-form" onsubmit="addComment(event, 2)">
+                    <input type="text" placeholder="Your Name" required>
+                    <textarea placeholder="Your Comment" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </article>
+
+        <article class="post">
+            <h3>The Art of Beer Tasting</h3>
+            <p><strong>Author:</strong> Randy Mosher | <strong>Date:</strong> 1984</p>
+            <img src="art of beer tasting.PNG" alt="Beer Tasting">
+            <p>Discover how to taste beer like a pro and appreciate its flavors. Here're the things you'll need to know about tasting beer in order to craft the draft lineup you've been dreaming of.
+            </p>
+            <p><strong>Tags:</strong> #Tasting #Beer</p>
+            <div class="social-share">
+                <a href="#" class="share-facebook">Share on Facebook
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="share-twitter">Share on Twitter</a>
+            </div>
+            <div class="comment-section">
+                <h4>Comments</h4>
+                <div id="comment-list-3"></div>
+                <form class="comment-form" onsubmit="addComment(event, 3)">
+                    <input type="text" placeholder="Your Name" required>
+                    <textarea placeholder="Your Comment" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </article>
+    </section>
+
+    <footer class="footer text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>About Us</h5>
+          <p>We are dedicated to brewing the finest craft beers. Join us on our journey to explore unique flavors and experiences.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ourbeers.html">Our Beers</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact Us</h5>
+          <p>Email: info@lonestarbeer.com</p>
+          <p>Phone: (123) 456-7890</p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/YourPage" target="_blank" rel="noopener noreferrer">
+                <img src="boook.png" alt="Facebook" style="width: 24px; height: 24px;">
+            </a>
+            <a href="https://twitter.com/YourProfile" target="_blank" rel="noopener noreferrer">
+                <img src="x logo.png" alt="Twitter" style="width: 24px; height: 24px;">
+            </a>
+            <a href="https://www.instagram.com/YourProfile" target="_blank" rel="noopener noreferrer">
+                <img src="insaaa.png" alt="Instagram" style="width: 24px; height: 24px;">
+            </a>
+        </div>
+        </div>
+      </div>
+      <hr class="my-4">
+      <p>&copy; 2024 Lone Star Beer Company. All rights reserved.</p>
+      <p class="small">Do not share with people under the age of consent.</p>
+      <p class="small">Please drink responsibly.</p>
+    </div>
+  </footer>
+  
+    <script src="script.js"></script>
+    <script src="banner.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

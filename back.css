@@ -1,0 +1,13 @@
+body {
+    background-image: url(fizz.jpg);
+}
+
+.container {
+    color: white; /* Set text color to white for all text in the container */
+}
+
+.container h1,
+.container h2,
+.container p {
+    color: white; /* Ensures specific elements are also white */
+}

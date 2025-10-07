@@ -1,0 +1,232 @@
+
+/* styles.css */
+
+/* Introduction section styles */
+.introduction {
+    background-color: #f9f9f9; /* Light background color */
+    padding: 20px; /* Padding around the text */
+    border-radius: 5px; /* Rounded corners */
+    margin: 20px 0; /* Margin above and below the section */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.introduction h3 {
+    color: #333; /* Darker color for the heading */
+}
+
+.introduction p {
+    color: #555; /* Slightly lighter color for the paragraph text */
+}/* General Reset */
+
+
+    body, h1,h2, p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header .logo h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Styles */
+main {
+    text-align: center; /* Center text in the main section */
+    margin: 20px 0;
+}
+/* Centered image styles */
+.centered-image {
+    display: block; /* Make the image a block element */
+    margin: 0 auto; /* Center the image horizontally */
+    max-width: 100%; /* Responsive image */
+    height: auto; /* Maintain aspect ratio */
+}
+
+
+/* Featured Posts Section */
+.featured-posts {
+    flex: 3;
+    margin-right: 20px;
+}
+
+.post {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.post h3 {
+    color: #4a4a4a;
+}
+
+.post img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.social-share {
+    margin-top: 10px;
+}
+
+.social-share a {
+    margin-right: 10px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.social-share a:hover {
+    text-decoration: underline;
+}
+
+/* Comment Section */
+.comment-section {
+    margin-top: 20px;
+}
+
+.comment-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-form input,
+.comment-form textarea {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.comment-form button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.comment-form button:hover {
+    background: #0056b3;
+}
+
+/* Sidebar Styles */
+aside {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+aside h2 {
+    margin-bottom: 20px;
+}
+
+aside form {
+    display: flex;
+    flex-direction: column;
+}
+
+aside form input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+aside form button {
+    padding: 10px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+aside form button:hover {
+    background: #0056b3;
+}
+
+/* Testimonials Section */
+.testimonials {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.testimonial {
+    margin-bottom: 15px;
+}
+
+.testimonial cite {
+    display: block;
+    font-style: italic;
+    color: #555;
+}
+
+/* Footer Styles 
+footer {
+    background: black;
+    color: #fff;
+    padding: 20px 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer .social-links a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer .social-links a:hover {
+    text-decoration: underline;
+}
+*/
+/* Responsive Styles */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    aside {
+        margin-top: 20px;
+    }
+}
